@@ -19,7 +19,7 @@ const navigate = useNavigate();
     px-6 md:px-16 lg:px-36 py-5"
     >
       <Link to="/">
-        <img src={assets.logo} alt="" className="w=36 h-auto" />
+        <img src={assets.logo} alt="" className="w=1 h-17" />
       </Link>
 
         <div className={`max-md:absolute max-md:top-8 max-md:left-0 max-md:font-medium
